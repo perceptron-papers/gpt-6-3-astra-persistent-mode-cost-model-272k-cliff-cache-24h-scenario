@@ -1,0 +1,248 @@
+{
+  "prices_per_1m": {
+    "short_context": {
+      "input": 8.0,
+      "cached": 0.4,
+      "write_30m": 10.0,
+      "write_12h": 20.0,
+      "output": 40.0
+    },
+    "long_context": {
+      "input": 16.0,
+      "cached": 0.8,
+      "write_30m": 20.0,
+      "write_12h": 40.0,
+      "output": 60.0
+    },
+    "cliff_input_tokens": 272000
+  },
+  "cliff": {
+    "output_tokens": 50000,
+    "at_272000": 4.176,
+    "at_272001": 7.352016,
+    "marginal_one_token": 3.176016,
+    "pct_increase": 76.05,
+    "fully_cached_at_272000": 2.1088,
+    "fully_cached_at_272001": 3.217601,
+    "fully_cached_marginal": 1.108801
+  },
+  "cache_breakeven": {
+    "short_context": {
+      "30m": {
+        "breakeven_requests": 2,
+        "rows": [
+          {
+            "requests": 1,
+            "uncached_usd_per_1m_prefix": 8.0,
+            "cached_usd_per_1m_prefix": 10.0
+          },
+          {
+            "requests": 2,
+            "uncached_usd_per_1m_prefix": 16.0,
+            "cached_usd_per_1m_prefix": 10.4
+          },
+          {
+            "requests": 3,
+            "uncached_usd_per_1m_prefix": 24.0,
+            "cached_usd_per_1m_prefix": 10.8
+          },
+          {
+            "requests": 4,
+            "uncached_usd_per_1m_prefix": 32.0,
+            "cached_usd_per_1m_prefix": 11.2
+          },
+          {
+            "requests": 5,
+            "uncached_usd_per_1m_prefix": 40.0,
+            "cached_usd_per_1m_prefix": 11.6
+          },
+          {
+            "requests": 6,
+            "uncached_usd_per_1m_prefix": 48.0,
+            "cached_usd_per_1m_prefix": 12.0
+          }
+        ]
+      },
+      "12h": {
+        "breakeven_requests": 3,
+        "rows": [
+          {
+            "requests": 1,
+            "uncached_usd_per_1m_prefix": 8.0,
+            "cached_usd_per_1m_prefix": 20.0
+          },
+          {
+            "requests": 2,
+            "uncached_usd_per_1m_prefix": 16.0,
+            "cached_usd_per_1m_prefix": 20.4
+          },
+          {
+            "requests": 3,
+            "uncached_usd_per_1m_prefix": 24.0,
+            "cached_usd_per_1m_prefix": 20.8
+          },
+          {
+            "requests": 4,
+            "uncached_usd_per_1m_prefix": 32.0,
+            "cached_usd_per_1m_prefix": 21.2
+          },
+          {
+            "requests": 5,
+            "uncached_usd_per_1m_prefix": 40.0,
+            "cached_usd_per_1m_prefix": 21.6
+          },
+          {
+            "requests": 6,
+            "uncached_usd_per_1m_prefix": 48.0,
+            "cached_usd_per_1m_prefix": 22.0
+          }
+        ]
+      }
+    },
+    "long_context": {
+      "30m": {
+        "breakeven_requests": 2,
+        "rows": [
+          {
+            "requests": 1,
+            "uncached_usd_per_1m_prefix": 16.0,
+            "cached_usd_per_1m_prefix": 20.0
+          },
+          {
+            "requests": 2,
+            "uncached_usd_per_1m_prefix": 32.0,
+            "cached_usd_per_1m_prefix": 20.8
+          },
+          {
+            "requests": 3,
+            "uncached_usd_per_1m_prefix": 48.0,
+            "cached_usd_per_1m_prefix": 21.6
+          },
+          {
+            "requests": 4,
+            "uncached_usd_per_1m_prefix": 64.0,
+            "cached_usd_per_1m_prefix": 22.4
+          },
+          {
+            "requests": 5,
+            "uncached_usd_per_1m_prefix": 80.0,
+            "cached_usd_per_1m_prefix": 23.2
+          },
+          {
+            "requests": 6,
+            "uncached_usd_per_1m_prefix": 96.0,
+            "cached_usd_per_1m_prefix": 24.0
+          }
+        ]
+      },
+      "12h": {
+        "breakeven_requests": 3,
+        "rows": [
+          {
+            "requests": 1,
+            "uncached_usd_per_1m_prefix": 16.0,
+            "cached_usd_per_1m_prefix": 40.0
+          },
+          {
+            "requests": 2,
+            "uncached_usd_per_1m_prefix": 32.0,
+            "cached_usd_per_1m_prefix": 40.8
+          },
+          {
+            "requests": 3,
+            "uncached_usd_per_1m_prefix": 48.0,
+            "cached_usd_per_1m_prefix": 41.6
+          },
+          {
+            "requests": 4,
+            "uncached_usd_per_1m_prefix": 64.0,
+            "cached_usd_per_1m_prefix": 42.4
+          },
+          {
+            "requests": 5,
+            "uncached_usd_per_1m_prefix": 80.0,
+            "cached_usd_per_1m_prefix": 43.2
+          },
+          {
+            "requests": 6,
+            "uncached_usd_per_1m_prefix": 96.0,
+            "cached_usd_per_1m_prefix": 44.0
+          }
+        ]
+      }
+    }
+  },
+  "hourly_prefix_24h": {
+    "prefix_tokens": 200000,
+    "attempts": 24,
+    "uncached_usd": 38.4,
+    "write_30m_every_attempt_usd": 48.0,
+    "write_12h_twice_usd": 9.76,
+    "saving_12h_vs_uncached_pct": 74.6
+  },
+  "scenario_assumptions": {
+    "start_input": 120000,
+    "growth_per_attempt": 15000,
+    "output_per_attempt": 40000,
+    "attempts_per_hour": 1
+  },
+  "scenarios": [
+    {
+      "hours": 1,
+      "attempts": 1,
+      "input_tokens_total": 120000,
+      "output_tokens_total": 40000,
+      "final_attempt_input": 120000,
+      "long_context_attempts": 0,
+      "first_long_context_attempt": null,
+      "standard_usd": 2.56,
+      "background_2h_if_eligible_usd": 1.79,
+      "background_8h_if_eligible_usd": 1.54,
+      "fast_2x_usd": 5.12
+    },
+    {
+      "hours": 8,
+      "attempts": 8,
+      "input_tokens_total": 1380000,
+      "output_tokens_total": 320000,
+      "final_attempt_input": 225000,
+      "long_context_attempts": 0,
+      "first_long_context_attempt": null,
+      "standard_usd": 23.84,
+      "background_2h_if_eligible_usd": 16.69,
+      "background_8h_if_eligible_usd": 14.3,
+      "fast_2x_usd": 47.68
+    },
+    {
+      "hours": 24,
+      "attempts": 24,
+      "input_tokens_total": 7020000,
+      "output_tokens_total": 960000,
+      "final_attempt_input": 465000,
+      "long_context_attempts": 13,
+      "first_long_context_attempt": 12,
+      "standard_usd": 143.96,
+      "background_2h_if_eligible_usd": 100.77,
+      "background_8h_if_eligible_usd": 86.38,
+      "fast_2x_usd": 287.92
+    }
+  ],
+  "fixed_effort_max_single_request": {
+    "input_120000_output_128000_usd": 6.08,
+    "input_272000_output_128000_usd": 7.3,
+    "input_272001_output_128000_usd": 12.03
+  },
+  "budget_caps": {
+    "scenario_24h_usd": 143.96,
+    "scenario_avg_usd_per_attempt": 6.0,
+    "attempts_under_$100": 16,
+    "runs_24h_under_$100": 0.69,
+    "attempts_under_$500": 83,
+    "runs_24h_under_$500": 3.47,
+    "attempts_under_$1000": 166,
+    "runs_24h_under_$1000": 6.95,
+    "output_tokens_per_$100_short": 2500000,
+    "output_tokens_per_$100_long": 1666666,
+    "scenario_24h_vs_fixed_max_120k_ratio": 23.7
+  }
+}
